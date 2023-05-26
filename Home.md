@@ -1,5 +1,3 @@
-Welcome to the connecting-people-my-first-chatroom wiki!
-
 ## Analyseren
 
 Voor het verzekeren van orde in de chat vond ik een bron die anti spam activeert.
